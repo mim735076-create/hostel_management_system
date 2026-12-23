@@ -1,0 +1,34 @@
+# Hostel Management System
+
+The **Hostel Management System** is a console-based application developed using the C programming language as part of a Software Engineering Capstone Project. The main purpose of this project is to simplify and organize hostel management activities through a basic computerized system.
+
+The application provides three types of user roles: **Administrator, Student, and Accountant**. Each role has access to specific functionalities according to its responsibilities.
+
+## Key Features
+
+- User Registration and Login
+- Role-Based Access Control
+- Student Information Management
+- Room Management and Availability Checking
+- Room Application and Allocation
+- Hostel Payment and Fee Management
+- Complaint Submission and Management
+- Accountant Account Approval
+- System Visit Tracking
+- Report Generation
+
+## Technologies and Concepts Used
+
+- C Programming Language
+- Structures and Functions
+- Pointers
+- Arrays and Strings
+- File Handling using `.txt` files
+
+## Testing
+
+An Excel-based test case document is included in the Documentation folder. It contains test scenarios, test steps, expected results, and actual results.
+
+## Project Objective
+
+This project demonstrates the practical application of fundamental C programming concepts in developing a basic hostel management system. It aims to organize hostel-related information and simplify administrative activities.
